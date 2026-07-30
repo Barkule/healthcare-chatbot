@@ -1,0 +1,129 @@
+  
+AI Engineer Technical Assignment – Healthcare AI Chatbot  
+  
+Position - AI Engineer (Contractual)  
+  
+Objective  
+  
+The goal of this assignment is to evaluate your ability to design, develop, and explain an LLM-powered chatbot. You are required to build a chatbot capable of answering healthcare-related questions using a Large Language Model (LLM).  
+  
+Assignment  
+  
+Build an AI-powered Healthcare Chatbot that allows users to interact through a simple chat interface.  
+  
+The chatbot should be capable of answering general healthcare-related questions such as:  
+  
+1.Common symptoms  
+2.General diseases  
+3.Healthy lifestyle suggestions  
+4.Nutrition and diet  
+5.Preventive healthcare  
+6.First-aid guidance  
+  
+ Note: The chatbot should not provide medical diagnoses or replace professional medical advice. It should clearly state a disclaimer whenever appropriate.  
+  
+Technical Requirements  
+  
+You may use any of the following technologies:  
+  
+Frontend  
+Streamlit (Preferred)  
+React  
+Gradio  
+Flask  
+  
+Any UI framework of your choice  
+  
+Backend  
+Python  
+FastAPI / Flask (Optional)  
+LLM  
+  
+You may use any LLM, including:  
+  
+OpenAI GPT  
+Gemini Claude  
+Llama  
+Mistral  
+  
+Any open-source model  
+  
+Optional Enhancements  
+Candidates are encouraged to implement additional features such as:  
+Prompt Engineering  
+Context-aware conversations  
+Chat history  
+Retrieval-Augmented Generation (RAG)  
+Vector Database (FAISS/Chroma)  
+Medical knowledge base integration  
+Conversation memory  
+Response guardrails  
+Citation of sources  
+  
+Deliverables  
+  
+Please submit the following:  
+  
+Source Code  
+Complete project code  
+Proper folder structure  
+README with setup instructions  
+Requirements.txt  
+  
+Architecture Presentation (4-5 Slides)  
+  
+Include:  
+Overall system architecture  
+Tech stack used  
+LLM selection and rationale  
+Application workflow  
+Prompt engineering strategy  
+Any additional components (RAG, memory, APIs, vector DB, etc.)  
+Challenges faced and solutions  
+  
+Logic Documentation  
+  
+Briefly explain:  
+How your chatbot processes user queries  
+How prompts are customized  
+How responses are generated  
+Any safety measures or validation implemented  
+Any assumptions made during development  
+  
+Evaluation Criteria  
+  
+Criteria Weightage  
+  
+Code Quality & Structure 25% Chatbot Functionality 25%  
+Prompt Engineering & Logic 20%  
+UI/UX 10%  
+ 
+
+Architecture & Documentation  
+10%  
+Innovation & Additional Features  
+10%  
+  
+Submission Guidelines  
+  
+Submit:  
+  
+Source code (GitHub repository or ZIP file)  
+Architecture Presentation (PDF or PPT)  
+Logic Documentation (PDF)  
+Demo video (Optional but recommended)  
+  
+  
+Submission Deadline  
+  
+Within 48 hours of receiving this assignment.  
+  
+Important Notes  
+  
+Write clean, modular, and well-documented code.  
+Chatbot should handle healthcare-related queries in a user-friendly manner.  
+Do not include copyrighted or proprietary datasets unless you have permission to use them. Ensure your application is easy to run using the instructions provided in the README.  
+  
+  
+We wish you all the best and look forward to reviewing your solution!  
+  
