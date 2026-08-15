@@ -121,9 +121,9 @@ Copy `.env.example` to `.env` or enter your keys directly in the Streamlit Sideb
 ```bash
 cp .env.example .env
 ```
-*(Note: If no API key is supplied, the chatbot operates smoothly using the built-in Offline Intelligent Medical Engine).*
+*(Note:If no API key is supplied, the chatbot operates smoothly using the built-in Offline Intelligent Medical Engine).*
 
-### 4. Launch Streamlit Chatbot App
+### 4.Launch Streamlit Chatbot App
 ```bash
 streamlit run app.py
 ```
